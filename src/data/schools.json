@@ -1,0 +1,5336 @@
+[
+  {
+    "id": "academic-and-career-education-academy-9-12",
+    "schoolName": "Academic and Career Education Academy (9-12)",
+    "senator": {
+      "name": "Roger Hauck",
+      "party": "R",
+      "email": "SenRHauck@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Bill Schuette",
+      "party": "R",
+      "email": "BillSchuette@house.mi.gov"
+    }
+  },
+  {
+    "id": "academy-for-business-and-technology-elementary-k-5",
+    "schoolName": "Academy for Business and Technology Elementary (K-5)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alabas Farhat",
+      "party": "D",
+      "email": "AlabasFarhat@house.mi.gov"
+    }
+  },
+  {
+    "id": "academy-for-business-and-technology-high-school-6-12",
+    "schoolName": "Academy for Business and Technology High School (6-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tullio Liberati",
+      "party": "D",
+      "email": "TullioLiberati@house.mi.gov"
+    }
+  },
+  {
+    "id": "academy-of-warren-dk-8",
+    "schoolName": "Academy of Warren (DK-8)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "email": "DonavanMcKinney@house.mi.gov"
+    }
+  },
+  {
+    "id": "achieve-charter-academy-k-8",
+    "schoolName": "Achieve Charter Academy (K-8)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ranjeev Puri",
+      "party": "D",
+      "email": "RanjeevPuri@house.mi.gov"
+    }
+  },
+  {
+    "id": "achieve-detroit",
+    "schoolName": "Achieve-Detroit",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "adams-young-building-k-5",
+    "schoolName": "Adams-Young Building (K-5)",
+    "senator": {
+      "name": "Mallory McMorrow",
+      "party": "D",
+      "email": "SenMMcMorrow@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "advanced-technology-academy-k-12",
+    "schoolName": "Advanced Technology Academy (K-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alabas Farhat",
+      "party": "D",
+      "email": "AlabasFarhat@house.mi.gov"
+    }
+  },
+  {
+    "id": "agbu-alex-and-marie-manoogian-school-k-12",
+    "schoolName": "AGBU Alex and Marie Manoogian School (K-12)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "alternative-educational-academy-of-iosco-county-6-12",
+    "schoolName": "Alternative Educational Academy of Iosco County (6-12)",
+    "senator": {
+      "name": "Michele Hoitenga",
+      "party": "R",
+      "email": "SenMHoitenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike Hoadley",
+      "party": "R",
+      "email": "MikeHoadley@house.mi.gov"
+    }
+  },
+  {
+    "id": "alternative-educational-academy-of-ogemaw-county-6-12",
+    "schoolName": "Alternative Educational Academy of Ogemaw County (6-12)",
+    "senator": {
+      "name": "Michele Hoitenga",
+      "party": "R",
+      "email": "SenMHoitenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike Hoadley",
+      "party": "R",
+      "email": "MikeHoadley@house.mi.gov"
+    }
+  },
+  {
+    "id": "american-international-academy-lower-elementary-k-2",
+    "schoolName": "American International Academy - Lower Elementary (K-2)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "email": "DylanWegela@house.mi.gov"
+    }
+  },
+  {
+    "id": "american-international-academy-middle-hs-7-12",
+    "schoolName": "American International Academy - Middle/HS (7-12)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "email": "DylanWegela@house.mi.gov"
+    }
+  },
+  {
+    "id": "american-international-academy-upper-elementary-3-6",
+    "schoolName": "American International Academy - Upper Elementary (3-6)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "email": "DylanWegela@house.mi.gov"
+    }
+  },
+  {
+    "id": "american-montessori-academy-elementary-k-1",
+    "schoolName": "American Montessori Academy - Elementary (K-1)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "american-montessori-academy-upper-elementary-2-8",
+    "schoolName": "American Montessori Academy - Upper Elementary (2-8)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Peter Herzberg",
+      "party": "D",
+      "email": "PeterHerzberg@house.mi.gov"
+    }
+  },
+  {
+    "id": "arbor-academy-k-8",
+    "schoolName": "Arbor Academy (K-8)",
+    "senator": {
+      "name": "Thomas Albert",
+      "party": "R",
+      "email": "SenTAlbert@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Steven Frisbie",
+      "party": "R",
+      "email": "SteveFrisbie@house.mi.gov"
+    }
+  },
+  {
+    "id": "arbor-preparatory-high-school-9-12",
+    "schoolName": "Arbor Preparatory High School (9-12)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "email": "JimmieWilson@house.mi.gov"
+    }
+  },
+  {
+    "id": "arts-academy-in-the-woods-6-12",
+    "schoolName": "Arts Academy in the Woods (6-12)",
+    "senator": {
+      "name": "Veronica Klinefelt",
+      "party": "D",
+      "email": "SenVKlinefelt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alicia St. Germaine",
+      "party": "R",
+      "email": "AliciaStGermaine@house.mi.gov"
+    }
+  },
+  {
+    "id": "arts-and-technology-academy-of-pontiac-k-12",
+    "schoolName": "Arts and Technology Academy of Pontiac (K-12)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "barack-obama-leadership-academy-k-8",
+    "schoolName": "Barack Obama Leadership Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "battle-creek-area-learning-center-9-12",
+    "schoolName": "Battle Creek Area Learning Center (9-12)",
+    "senator": {
+      "name": "Thomas Albert",
+      "party": "R",
+      "email": "SenTAlbert@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Steven Frisbie",
+      "party": "R",
+      "email": "SteveFrisbie@house.mi.gov"
+    }
+  },
+  {
+    "id": "battle-creek-montessori-academy-k-8",
+    "schoolName": "Battle Creek Montessori Academy (K-8)",
+    "senator": {
+      "name": "Thomas Albert",
+      "party": "R",
+      "email": "SenTAlbert@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Steven Frisbie",
+      "party": "R",
+      "email": "SteveFrisbie@house.mi.gov"
+    }
+  },
+  {
+    "id": "bay-city-academy-k-12",
+    "schoolName": "Bay City Academy (K-12)",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Timothy Beson",
+      "party": "R",
+      "email": "TimothyBeson@house.mi.gov"
+    }
+  },
+  {
+    "id": "bay-arenac-community-high-school-academy-9-12",
+    "schoolName": "Bay-Arenac Community High School Academy (9-12)",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Timothy Beson",
+      "party": "R",
+      "email": "TimothyBeson@house.mi.gov"
+    }
+  },
+  {
+    "id": "benton-harbor-charter-school-academy-k-8",
+    "schoolName": "Benton Harbor Charter School Academy (K-8)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joey Andrews",
+      "party": "D",
+      "email": "JoeyAndrews@house.mi.gov"
+    }
+  },
+  {
+    "id": "black-river-public-school-elementary-k-5",
+    "schoolName": "Black River Public School - Elementary (K-5)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Nancy DeBoer",
+      "party": "R",
+      "email": "NancyDeBoer@house.mi.gov"
+    }
+  },
+  {
+    "id": "black-river-public-school-middle-high-6-12",
+    "schoolName": "Black River Public School - Middle/High (6-12)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Nancy DeBoer",
+      "party": "R",
+      "email": "NancyDeBoer@house.mi.gov"
+    }
+  },
+  {
+    "id": "blended-learning-academies-credit-recovery-hs-9-12",
+    "schoolName": "Blended Learning Academies Credit Recovery HS (9-12)",
+    "senator": {
+      "name": "Sam Singh",
+      "party": "D",
+      "email": "SenSSingh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Emily Dievendorf",
+      "party": "D",
+      "email": "EmilyDievendorf@house.mi.gov"
+    }
+  },
+  {
+    "id": "blended-learning-academies-credit-recovery-livonia-9-12",
+    "schoolName": "Blended Learning Academies Credit Recovery Livonia (9-12)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "blue-water-middle-college-academy-9-12",
+    "schoolName": "Blue Water Middle College Academy (9-12)",
+    "senator": {
+      "name": "Daniel Lauwers",
+      "party": "R",
+      "email": "SenDLauwers@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Pavlov",
+      "party": "R",
+      "email": "JosephPavlov@house.mi.gov"
+    }
+  },
+  {
+    "id": "bradford-academy-k-12",
+    "schoolName": "Bradford Academy (K-12)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "branch-line-school-k-8",
+    "schoolName": "Branch Line School (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "bridge-academy-niaf-dearborn",
+    "schoolName": "Bridge Academy - NIAF Dearborn",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alabas Farhat",
+      "party": "D",
+      "email": "AlabasFarhat@house.mi.gov"
+    }
+  },
+  {
+    "id": "bridge-academy-niaf-warren",
+    "schoolName": "Bridge Academy - NIAF Warren",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike McFall",
+      "party": "D",
+      "email": "MikeMcFall@house.mi.gov"
+    }
+  },
+  {
+    "id": "bridge-academy-niaf-ypsilanti",
+    "schoolName": "Bridge Academy - NIAF Ypsilanti",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "email": "JimmieWilson@house.mi.gov"
+    }
+  },
+  {
+    "id": "bridge-academy-east-k-5",
+    "schoolName": "Bridge Academy East (K-5)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers-Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "bridge-academy-of-southwest-michigan-9-12",
+    "schoolName": "Bridge Academy of Southwest Michigan (9-12)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joey Andrews",
+      "party": "D",
+      "email": "JoeyAndrews@house.mi.gov"
+    }
+  },
+  {
+    "id": "bridge-academy-west-k-8",
+    "schoolName": "Bridge Academy West (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers-Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "bridge-impact",
+    "schoolName": "Bridge Impact",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers-Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "burton-glen-charter-academy-k-8",
+    "schoolName": "Burton Glen Charter Academy (K-8)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Martin",
+      "party": "R",
+      "email": "DavidMartin@house.mi.gov"
+    }
+  },
+  {
+    "id": "byron-center-charter-school-k-12",
+    "schoolName": "Byron Center Charter School (K-12)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Angela Rigas",
+      "party": "R",
+      "email": "AngelaRigas@house.mi.gov"
+    }
+  },
+  {
+    "id": "caniff-liberty-academy-k-8",
+    "schoolName": "Caniff Liberty Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers-Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "canton-charter-academy-k-8",
+    "schoolName": "Canton Charter Academy (K-8)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ranjeev Puri",
+      "party": "D",
+      "email": "RanjeevPuri@house.mi.gov"
+    }
+  },
+  {
+    "id": "canton-preparatory-high-school-7-12",
+    "schoolName": "Canton Preparatory High School (7-12)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ranjeev Puri",
+      "party": "D",
+      "email": "RanjeevPuri@house.mi.gov"
+    }
+  },
+  {
+    "id": "casman-alternative-academy-7-12",
+    "schoolName": "Casman Alternative Academy (7-12)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Curt VanderWall",
+      "party": "R",
+      "email": "CurtisVanderWall@house.mi.gov"
+    }
+  },
+  {
+    "id": "center-line-preparatory-academy-k-12",
+    "schoolName": "Center Line Preparatory Academy (K-12)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike MCFall",
+      "party": "D",
+      "email": "MikeMcFall@house.mi.gov"
+    }
+  },
+  {
+    "id": "central-academy-k-12",
+    "schoolName": "Central Academy (K-12)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Morgan Foreman",
+      "party": "D",
+      "email": "MorganForeman@house.mi.gov"
+    }
+  },
+  {
+    "id": "cesar-chavez-academy-high-school-9-12",
+    "schoolName": "Cesar Chavez Academy - High School (9-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "cesar-chavez-academy-lower-elementary-k-2",
+    "schoolName": "Cesar Chavez Academy - Lower Elementary (K-2)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "cesar-chavez-academy-middle-school-6-8",
+    "schoolName": "Cesar Chavez Academy - Middle School (6-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "cesar-chavez-academy-upper-elementary-3-5",
+    "schoolName": "Cesar Chavez Academy - Upper Elementary (3-5)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "chandler-park-academy-elementary-k-5",
+    "schoolName": "Chandler Park Academy Elementary (K-5)",
+    "senator": {
+      "name": "Kevin Hertel",
+      "party": "D",
+      "email": "SenKHertel@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Veronica Paiz",
+      "party": "D",
+      "email": "VeronicaPaiz@house.mi.gov"
+    }
+  },
+  {
+    "id": "chandler-park-academy-high-school-9-12",
+    "schoolName": "Chandler Park Academy High School (9-12)",
+    "senator": {
+      "name": "Kevin Hertel",
+      "party": "D",
+      "email": "SenKHertel@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Veronica Paiz",
+      "party": "D",
+      "email": "VeronicaPaiz@house.mi.gov"
+    }
+  },
+  {
+    "id": "chandler-park-academy-middle-school-6-8",
+    "schoolName": "Chandler Park Academy Middle School (6-8)",
+    "senator": {
+      "name": "Kevin Hertel",
+      "party": "D",
+      "email": "SenKHertel@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Veronica Paiz",
+      "party": "D",
+      "email": "VeronicaPaiz@house.mi.gov"
+    }
+  },
+  {
+    "id": "chandler-woods-charter-academy-k-8",
+    "schoolName": "Chandler Woods Charter Academy (K-8)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Bryan Posthumus",
+      "party": "R",
+      "email": "BryanPosthumus@house.mi.gov"
+    }
+  },
+  {
+    "id": "charlton-heston-academy-k-12",
+    "schoolName": "Charlton Heston Academy (K-12)",
+    "senator": {
+      "name": "Michele Hoitenga",
+      "party": "R",
+      "email": "SenMHoitenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ken Borton",
+      "party": "R",
+      "email": "KenBorton@house.mi.gov"
+    }
+  },
+  {
+    "id": "charlton-heston-academy-prek-campus",
+    "schoolName": "Charlton Heston Academy PreK Campus",
+    "senator": {
+      "name": "Michele Hoitenga",
+      "party": "R",
+      "email": "SenMHoitenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ken Borton",
+      "party": "R",
+      "email": "KenBorton@house.mi.gov"
+    }
+  },
+  {
+    "id": "charyl-stockwell-academy-dk-5",
+    "schoolName": "Charyl Stockwell Academy (DK-5)",
+    "senator": {
+      "name": "Lana Theis",
+      "party": "R",
+      "email": "SenLTheis@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Woolford",
+      "party": "R",
+      "email": "JasonWoolford@house.mi.gov"
+    }
+  },
+  {
+    "id": "charyl-stockwell-academy-high-school-9-12",
+    "schoolName": "Charyl Stockwell Academy High School (9-12)",
+    "senator": {
+      "name": "Lana Theis",
+      "party": "R",
+      "email": "SenLTheis@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ann Bollin",
+      "party": "R",
+      "email": "AnnBollin@house.mi.gov"
+    }
+  },
+  {
+    "id": "charyl-stockwell-academy-middle-school-6-8",
+    "schoolName": "Charyl Stockwell Academy Middle School (6-8)",
+    "senator": {
+      "name": "Lana Theis",
+      "party": "R",
+      "email": "SenLTheis@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ann Bollin",
+      "party": "R",
+      "email": "AnnBollin@house.mi.gov"
+    }
+  },
+  {
+    "id": "chatfield-school-k-8",
+    "schoolName": "Chatfield School (K-8)",
+    "senator": {
+      "name": "Kevin Daley",
+      "party": "R",
+      "email": "SenKDaley@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Phil Green",
+      "party": "R",
+      "email": "RepPhilGreen@house.mi.gov"
+    }
+  },
+  {
+    "id": "clara-b-ford-academy-5-12",
+    "schoolName": "Clara B. Ford Academy (5-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Erin Byrnes",
+      "party": "D",
+      "email": "ErinByrnes@house.mi.gov"
+    }
+  },
+  {
+    "id": "cole-academy-k-5",
+    "schoolName": "Cole Academy (K-5)",
+    "senator": {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "email": "SenSAnthony@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kara Hope",
+      "party": "D",
+      "email": "KaraHope@house.mi.gov"
+    }
+  },
+  {
+    "id": "cole-academy-east-k-5",
+    "schoolName": "Cole Academy East (K-5)",
+    "senator": {
+      "name": "Sam Singh",
+      "party": "D",
+      "email": "SenSSingh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Penelope Tsernoglou",
+      "party": "D",
+      "email": "PenelopeTsernoglou@house.mi.gov"
+    }
+  },
+  {
+    "id": "commonwealth-community-development-academy",
+    "schoolName": "Commonwealth Community Development Academy",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers-Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "concord-academy-boyne-k-12",
+    "schoolName": "Concord Academy - Boyne (K-12)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Parker Fairbairn",
+      "party": "R",
+      "email": "ParkerFairbairn@house.mi.gov"
+    }
+  },
+  {
+    "id": "concord-academy-petoskey-k-12",
+    "schoolName": "Concord Academy - Petoskey (K-12)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Parker Fairbairn",
+      "party": "R",
+      "email": "ParkerFairbairn@house.mi.gov"
+    }
+  },
+  {
+    "id": "copper-island-academy-k-8",
+    "schoolName": "Copper Island Academy (K-8)",
+    "senator": {
+      "name": "Edward McBroom",
+      "party": "R",
+      "email": "SenEMcBroom@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Gregory Markkanen",
+      "party": "R",
+      "email": "GregMarkkanen@house.mi.gov"
+    }
+  },
+  {
+    "id": "cornerstone-jefferson-douglass-academy-k-8",
+    "schoolName": "Cornerstone Jefferson-Douglass Academy (K-8)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "email": "DonavanMcKinney@house.mi.gov"
+    }
+  },
+  {
+    "id": "countryside-academy-middle-high-school-6-12",
+    "schoolName": "Countryside Academy - Middle/High School (6-12)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joey Andrews",
+      "party": "D",
+      "email": "JoeyAndrews@house.mi.gov"
+    }
+  },
+  {
+    "id": "countryside-academy-elementary-dk-5",
+    "schoolName": "Countryside Academy Elementary (DK-5)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joey Andrews",
+      "party": "D",
+      "email": "JoeyAndrews@house.mi.gov"
+    }
+  },
+  {
+    "id": "covenant-high-school-central-9-12",
+    "schoolName": "Covenant High School Central (9-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "covenant-high-school-east-9-12",
+    "schoolName": "Covenant High School East (9-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "covenant-high-school-grand-rapids-9-12",
+    "schoolName": "Covenant High School Grand Rapids (9-12)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "covenant-high-school-southwest-9-12",
+    "schoolName": "Covenant High School Southwest (9-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "covenant-school-spectrum-7-12",
+    "schoolName": "Covenant School Spectrum (7-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "creative-montessori-academy-k-8",
+    "schoolName": "Creative Montessori Academy (K-8)",
+    "senator": {
+      "name": "Darrin Camilleri",
+      "party": "D",
+      "email": "SenDCamilleri@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tullio Liberati",
+      "party": "D",
+      "email": "TullioLiberati@house.mi.gov"
+    }
+  },
+  {
+    "id": "creative-technologies-academy-k-12",
+    "schoolName": "Creative Technologies Academy (K-12)",
+    "senator": {
+      "name": "Rick Outman",
+      "party": "R",
+      "email": "SenROutman@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Pat Outman",
+      "party": "R",
+      "email": "PatOutman@house.mi.gov"
+    }
+  },
+  {
+    "id": "crescent-academy-elementary-3-6",
+    "schoolName": "Crescent Academy - Elementary (3-6)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "crescent-academy-middle-school-7-10",
+    "schoolName": "Crescent Academy - Middle School (7-10)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "crescent-academy-pk-2",
+    "schoolName": "Crescent Academy - PK-2",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Natalie Price",
+      "party": "D",
+      "email": "NataliePrice@house.mi.gov"
+    }
+  },
+  {
+    "id": "cross-creek-charter-academy-k-8",
+    "schoolName": "Cross Creek Charter Academy (K-8)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Rachelle Smit",
+      "party": "R",
+      "email": "RachelleSmit@house.mi.gov"
+    }
+  },
+  {
+    "id": "crossroads-charter-academy-elementary-k-5",
+    "schoolName": "Crossroads Charter Academy - Elementary (K-5)",
+    "senator": {
+      "name": "Roger Hauck",
+      "party": "R",
+      "email": "SenRHauck@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tom Kunse",
+      "party": "R",
+      "email": "TomKunse@house.mi.gov"
+    }
+  },
+  {
+    "id": "crossroads-charter-academy-6-12",
+    "schoolName": "Crossroads Charter Academy (6-12)",
+    "senator": {
+      "name": "Roger Hauck",
+      "party": "R",
+      "email": "SenRHauck@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tom Kunse",
+      "party": "R",
+      "email": "TomKunse@house.mi.gov"
+    }
+  },
+  {
+    "id": "da-vinci-insitute-k-5",
+    "schoolName": "da Vinci Insitute (K-5)",
+    "senator": {
+      "name": "Sue Shink",
+      "party": "D",
+      "email": "SenSShink@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kathy Schmaltz",
+      "party": "R",
+      "email": "KathySchmaltz@house.mi.gov"
+    }
+  },
+  {
+    "id": "da-vinci-institute-k-12",
+    "schoolName": "da Vinci Institute (K-12)",
+    "senator": {
+      "name": "Sue Shink",
+      "party": "D",
+      "email": "SenSShink@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kathy Schmaltz",
+      "party": "R",
+      "email": "KathySchmaltz@house.mi.gov"
+    }
+  },
+  {
+    "id": "david-ellis-academy-k-8-detroit",
+    "schoolName": "David Ellis Academy (K-8) (Detroit)",
+    "senator": {
+      "name": "Mallory McMorrow",
+      "party": "D",
+      "email": "SenMMcMorrow@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "david-ellis-academy-west-k-8-redford",
+    "schoolName": "David Ellis Academy West (K-8) (Redford)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "detour-arts-and-technology-academy-k-12",
+    "schoolName": "DeTour Arts and Technology Academy (K-12)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Parker Fairbairn",
+      "party": "R",
+      "email": "ParkerFairbairn@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-academy-of-arts-sciences-k-5",
+    "schoolName": "Detroit Academy of Arts & Sciences (K-5)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-academy-of-arts-sciences-middle-school-6-8",
+    "schoolName": "Detroit Academy of Arts & Sciences Middle School (6-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-achievement-academy-k-8",
+    "schoolName": "Detroit Achievement Academy (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-community-schools-elementary-k-8",
+    "schoolName": "Detroit Community Schools - Elementary (K-8)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-community-schools-high-school-9-12",
+    "schoolName": "Detroit Community Schools - High School (9-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-edison-public-school-academy-high-school-9-12",
+    "schoolName": "Detroit Edison Public School Academy - High School (9-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-edison-public-school-academy-k-8",
+    "schoolName": "Detroit Edison Public School Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-enterprise-academy-k-8",
+    "schoolName": "Detroit Enterprise Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-innovation-academy-k-8",
+    "schoolName": "Detroit Innovation Academy (K-8)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Karen Whitsett",
+      "party": "D",
+      "email": "KarenWhitsett@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-leadership-academy-k-8",
+    "schoolName": "Detroit Leadership Academy (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-leadership-academy-high-school-9-12",
+    "schoolName": "Detroit Leadership Academy High School (9-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alabas Farhat",
+      "party": "D",
+      "email": "AlabasFarhat@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-merit-charter-academy-k-8",
+    "schoolName": "Detroit Merit Charter Academy (K-8)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-premier-academy-k-8",
+    "schoolName": "Detroit Premier Academy (K-8)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Karen Whitsett",
+      "party": "D",
+      "email": "KarenWhitsett@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-prep-k-8",
+    "schoolName": "Detroit Prep (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-public-safety-academy-9-12",
+    "schoolName": "Detroit Public Safety Academy (9-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "detroit-service-learning-academy-campus-k-8",
+    "schoolName": "Detroit Service Learning Academy Campus (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "discovery-creative-pathways-harper-woods-k-8",
+    "schoolName": "Discovery Creative Pathways - Harper Woods (K-8)",
+    "senator": {
+      "name": "Kevin Hertel",
+      "party": "D",
+      "email": "SenKHertel@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Veronica Paiz",
+      "party": "D",
+      "email": "VeronicaPaiz@house.mi.gov"
+    }
+  },
+  {
+    "id": "discovery-creative-pathways-redford-k-8",
+    "schoolName": "Discovery Creative Pathways - Redford (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "dove-academy-of-detroit-k-8",
+    "schoolName": "Dove Academy of Detroit (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "email": "DonavanMcKinney@house.mi.gov"
+    }
+  },
+  {
+    "id": "dr-joseph-f-pollack-academic-center-of-excellence-pace-academy",
+    "schoolName": "Dr. Joseph F. Pollack Academic Center of Excellence (PACE Academy)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "dr-martin-luther-king-jr-academy-3-5",
+    "schoolName": "Dr. Martin Luther King Jr. Academy (3-5)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "eagle-crest-charter-academy-k-8",
+    "schoolName": "Eagle Crest Charter Academy (K-8)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Nancy DeBoer",
+      "party": "R",
+      "email": "NancyDeBoer@house.mi.gov"
+    }
+  },
+  {
+    "id": "eagles-nest-academy-k-6",
+    "schoolName": "Eagles Nest Academy (K-6)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cynthia Neeley",
+      "party": "D",
+      "email": "CynthiaNeeley@house.mi.gov"
+    }
+  },
+  {
+    "id": "east-arbor-charter-academy-k-8",
+    "schoolName": "East Arbor Charter Academy (K-8)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "email": "JimmieWilson@house.mi.gov"
+    }
+  },
+  {
+    "id": "east-shore-leadership-academy-k-8",
+    "schoolName": "East Shore Leadership Academy (K-8)",
+    "senator": {
+      "name": "Daniel Lauwers",
+      "party": "R",
+      "email": "SenDLauwers@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Pavlov",
+      "party": "R",
+      "email": "JosephPavlov@house.mi.gov"
+    }
+  },
+  {
+    "id": "eaton-academy-k-8",
+    "schoolName": "Eaton Academy (K-8)",
+    "senator": {
+      "name": "Veronica Klinefelt",
+      "party": "D",
+      "email": "SenVKlinefelt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kimberly Edwards",
+      "party": "D",
+      "email": "KimberlyEdwards@house.mi.gov"
+    }
+  },
+  {
+    "id": "edgewood-elementary-school-k-2",
+    "schoolName": "Edgewood Elementary School (K-2)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "endeavor-charter-academy-k-8",
+    "schoolName": "Endeavor Charter Academy (K-8)",
+    "senator": {
+      "name": "Thomas Albert",
+      "party": "R",
+      "email": "SenTAlbert@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Steven Frisbie",
+      "party": "R",
+      "email": "SteveFrisbie@house.mi.gov"
+    }
+  },
+  {
+    "id": "escuela-avancemos-k-8",
+    "schoolName": "Escuela Avancemos! (K-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "excel-charter-academy-k-8",
+    "schoolName": "Excel Charter Academy (K-8)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "faxon-academyy-k-8",
+    "schoolName": "Faxon Academyy (K-8)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "flagship-charter-academy-k-8",
+    "schoolName": "Flagship Charter Academy K-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Helena Scott",
+      "party": "D",
+      "email": "HelenaScott@house.mi.gov"
+    }
+  },
+  {
+    "id": "flat-river-academy-k-8",
+    "schoolName": "Flat River Academy (K-8)",
+    "senator": {
+      "name": "Rick Outman",
+      "party": "R",
+      "email": "SenROutman@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Pat Outman",
+      "party": "R",
+      "email": "PatOutman@house.mi.gov"
+    }
+  },
+  {
+    "id": "flex-high-burton-9-12",
+    "schoolName": "Flex High - Burton (9-12)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Martin",
+      "party": "R",
+      "email": "DavidMartin@house.mi.gov"
+    }
+  },
+  {
+    "id": "flex-high-north-flint-9-12",
+    "schoolName": "Flex High - North Flint (9-12)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cynthia Neeley",
+      "party": "D",
+      "email": "CynthiaNeeley@house.mi.gov"
+    }
+  },
+  {
+    "id": "flextech-high-school-shepherd-8-12",
+    "schoolName": "FlexTech High School - Shepherd (8-12)",
+    "senator": {
+      "name": "Roger Hauck",
+      "party": "R",
+      "email": "SenRHauck@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jerry Neyer",
+      "party": "R",
+      "email": "JerryNeyer@house.mi.gov"
+    }
+  },
+  {
+    "id": "flextech-high-school-9-12",
+    "schoolName": "FlexTech High School (9-12)",
+    "senator": {
+      "name": "Lana Theis",
+      "party": "R",
+      "email": "SenLTheis@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jennifer Conlin",
+      "party": "D",
+      "email": "JenniferConlin@house.mi.gov"
+    }
+  },
+  {
+    "id": "flint-cultural-center-academy-k-8",
+    "schoolName": "Flint Cultural Center Academy (K-8)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cynthia Neeley",
+      "party": "D",
+      "email": "CynthiaNeeley@house.mi.gov"
+    }
+  },
+  {
+    "id": "flint-cultural-center-academy-high-school-9-12",
+    "schoolName": "Flint Cultural Center Academy High School (9-12)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cynthia Neeley",
+      "party": "D",
+      "email": "CynthiaNeeley@house.mi.gov"
+    }
+  },
+  {
+    "id": "fortis-academy-k-8",
+    "schoolName": "Fortis Academy (K-8)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "email": "JimmieWilson@house.mi.gov"
+    }
+  },
+  {
+    "id": "fostering-leadership-academy-k-8",
+    "schoolName": "Fostering Leadership Academy (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "four-corners-montessori-academy-k-8",
+    "schoolName": "Four Corners Montessori Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike McFall",
+      "party": "D",
+      "email": "MikeMcFall@house.mi.gov"
+    }
+  },
+  {
+    "id": "francis-reh-academy-k-8",
+    "schoolName": "Francis Reh Academy (K-8)",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Amos O'Neal",
+      "party": "D",
+      "email": "AmosONeal@house.mi.gov"
+    }
+  },
+  {
+    "id": "frontier-international-academy-warren-k-5",
+    "schoolName": "Frontier International Academy - Warren (K-5)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mai Xiong",
+      "party": "D",
+      "email": "MaiXiong@house.mi.gov"
+    }
+  },
+  {
+    "id": "frontier-international-academy-detroit-k-5-9-12-only",
+    "schoolName": "Frontier International Academy Detroit (K-5 & 9-12 only)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "gateway-to-success-academy-6-12",
+    "schoolName": "Gateway to Success Academy (6-12)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Curt VanderWall",
+      "party": "R",
+      "email": "CurtisVanderWall@house.mi.gov"
+    }
+  },
+  {
+    "id": "gee-compass-academy-cyber-school-k-12",
+    "schoolName": "GEE Compass Academy (cyber school) (K-12)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "email": "JimmieWilson@house.mi.gov"
+    }
+  },
+  {
+    "id": "george-crockett-academy",
+    "schoolName": "George Crockett Academy",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "george-washington-carver-elementary-school-k-4",
+    "schoolName": "George Washington Carver Elementary School (K-4)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "george-washington-carver-middle-school-5-8",
+    "schoolName": "George Washington Carver Middle School (5-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "gerald-dawkins-academy-k-4",
+    "schoolName": "Gerald Dawkins Academy (K-4)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "global-heights-academy-k-8",
+    "schoolName": "Global Heights Academy (K-8)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Erin Byrnes",
+      "party": "D",
+      "email": "ErinByrnes@house.mi.gov"
+    }
+  },
+  {
+    "id": "global-tech-academy-k-8",
+    "schoolName": "Global Tech Academy (K-8)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "email": "JimmieWilson@house.mi.gov"
+    }
+  },
+  {
+    "id": "grand-blanc-academy-k-8",
+    "schoolName": "Grand Blanc Academy (K-8)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Martin",
+      "party": "R",
+      "email": "DavidMartin@house.mi.gov"
+    }
+  },
+  {
+    "id": "grand-rapids-child-discovery-center-k-5",
+    "schoolName": "Grand Rapids Child Discovery Center (K-5)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "grand-river-academy-k-8",
+    "schoolName": "Grand River Academy (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "grand-river-preparatory-high-school-9-12",
+    "schoolName": "Grand River Preparatory High School (9-12)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Phil Skaggs",
+      "party": "D",
+      "email": "PhilSkaggs@house.mi.gov"
+    }
+  },
+  {
+    "id": "grand-traverse-academy",
+    "schoolName": "Grand Traverse Academy",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Betsy Coffia",
+      "party": "D",
+      "email": "BetsyCoffia@house.mi.gov"
+    }
+  },
+  {
+    "id": "great-lakes-academy-k-8",
+    "schoolName": "Great Lakes Academy (K-8)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "great-lakes-learning-academy-ms-hs-6-12-virtual",
+    "schoolName": "Great Lakes Learning Academy - MS/HS (6-12) (virtual)",
+    "senator": {
+      "name": "Sam Singh",
+      "party": "D",
+      "email": "SenSSingh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Julie Brixie",
+      "party": "D",
+      "email": "JulieBrixie@house.mi.gov"
+    }
+  },
+  {
+    "id": "great-lakes-learning-academy-alternative-hs-9-12",
+    "schoolName": "Great Lakes Learning Academy Alternative HS (9-12)",
+    "senator": {
+      "name": "Sam Singh",
+      "party": "D",
+      "email": "SenSSingh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Julie Brixie",
+      "party": "D",
+      "email": "JulieBrixie@house.mi.gov"
+    }
+  },
+  {
+    "id": "great-oaks-academy-k-8",
+    "schoolName": "Great Oaks Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "email": "DonavanMcKinney@house.mi.gov"
+    }
+  },
+  {
+    "id": "greater-heights-academy-k-6",
+    "schoolName": "Greater Heights Academy (K-6)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jasper Martus",
+      "party": "D",
+      "email": "JasperMartus@house.mi.gov"
+    }
+  },
+  {
+    "id": "grove-montessori",
+    "schoolName": "Grove Montessori",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "hamtramck-academy-k-8",
+    "schoolName": "Hamtramck Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "hanley-international-academy-k-8",
+    "schoolName": "Hanley International Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "henry-ford-academy-9-12",
+    "schoolName": "Henry Ford Academy (9-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alabas Farhat",
+      "party": "D",
+      "email": "AlabasFarhat@house.mi.gov"
+    }
+  },
+  {
+    "id": "highland-park-barber-preparatory-academy-pk-8",
+    "schoolName": "Highland Park (Barber Preparatory Academy) (PK-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "highpoint-virtual-academy-of-michigan-k-12",
+    "schoolName": "Highpoint Virtual Academy of Michigan (K-12)",
+    "senator": {
+      "name": "Michele Hoitenga",
+      "party": "R",
+      "email": "SenMHoitenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joseph Fox",
+      "party": "R",
+      "email": "JosephFox@house.mi.gov"
+    }
+  },
+  {
+    "id": "hillsdale-preparatory-school-k-8",
+    "schoolName": "Hillsdale Preparatory School (K-8)",
+    "senator": {
+      "name": "Joseph Bellino",
+      "party": "R",
+      "email": "SenJBellino@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jennifer Wortz",
+      "party": "R",
+      "email": "JenniferWortz@house.mi.gov"
+    }
+  },
+  {
+    "id": "holly-academy",
+    "schoolName": "Holly Academy",
+    "senator": {
+      "name": "Lana Theis",
+      "party": "R",
+      "email": "SenLTheis@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike Mueller",
+      "party": "R",
+      "email": "MikeMueller@house.mi.gov"
+    }
+  },
+  {
+    "id": "holly-park-academy-formerly-lansing-charter-academy-k-8",
+    "schoolName": "Holly Park Academy (formerly Lansing Charter Academy) (K-8)",
+    "senator": {
+      "name": "Sam Singh",
+      "party": "D",
+      "email": "SenSSingh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kara Hope",
+      "party": "D",
+      "email": "KaraHope@house.mi.gov"
+    }
+  },
+  {
+    "id": "honey-creek-community-school-k-8",
+    "schoolName": "Honey Creek Community School (K-8)",
+    "senator": {
+      "name": "Sue Shink",
+      "party": "D",
+      "email": "SenSShink@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Morgan Foreman",
+      "party": "D",
+      "email": "MorganForeman@house.mi.gov"
+    }
+  },
+  {
+    "id": "hope-academy-k-8",
+    "schoolName": "Hope Academy (K-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Helena Scott",
+      "party": "D",
+      "email": "HelenaScott@house.mi.gov"
+    }
+  },
+  {
+    "id": "hope-academy-of-west-michigan-k-12",
+    "schoolName": "Hope Academy of West Michigan (K-12)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "hope-of-detroit-academy-elementary-k-5",
+    "schoolName": "Hope of Detroit Academy - Elementary (K-5)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "hope-of-detroit-academy-middle-high-6-12",
+    "schoolName": "Hope of Detroit Academy - Middle/High (6-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "horizon-science-academy-new-bedford-pk-8",
+    "schoolName": "Horizon Science Academy New Bedford (PK-8)",
+    "senator": {
+      "name": "Joseph Bellino",
+      "party": "R",
+      "email": "SenJBellino@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "William Bruck",
+      "party": "R",
+      "email": "WilliamBruck@house.mi.gov"
+    }
+  },
+  {
+    "id": "huron-academy-metro-pkwy-dk-2",
+    "schoolName": "Huron Academy - Metro Pkwy (DK-2)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ron Robinson",
+      "party": "R",
+      "email": "RonRobinson@house.mi.gov"
+    }
+  },
+  {
+    "id": "huron-academy-utica-rd-3-8",
+    "schoolName": "Huron Academy - Utica Rd (3-8)",
+    "senator": {
+      "name": "Veronica Klinefelt",
+      "party": "D",
+      "email": "SenVKlinefelt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Denise Mentzer",
+      "party": "D",
+      "email": "DeniseMentzer@house.mi.gov"
+    }
+  },
+  {
+    "id": "icademy-global-k-12",
+    "schoolName": "iCademy Global (K-12)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Bradley Slagh",
+      "party": "R",
+      "email": "BradleySlagh@house.mi.gov"
+    }
+  },
+  {
+    "id": "infinity-institute-of-learning-capstone-academy-riverbend-4-12",
+    "schoolName": "Infinity Institute of Learning (Capstone Academy - Riverbend (4-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "infinity-institute-of-learning-capstone-wayne-co-juvenile-detention-fac-4-12",
+    "schoolName": "Infinity Institute of Learning (Capstone-Wayne Co. Juvenile Detention Fac. (4-12))",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "inkster-preparatory-academy-k-8",
+    "schoolName": "Inkster Preparatory Academy (K-8)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "email": "DylanWegela@house.mi.gov"
+    }
+  },
+  {
+    "id": "innocademy-allegan-campus-k-8",
+    "schoolName": "Innocademy - Allegan Campus (K-8)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Rachelle Smit",
+      "party": "R",
+      "email": "RachelleSmit@house.mi.gov"
+    }
+  },
+  {
+    "id": "innocademy-k-8",
+    "schoolName": "Innocademy (K-8)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Bradley Slagh",
+      "party": "R",
+      "email": "BradleySlagh@house.mi.gov"
+    }
+  },
+  {
+    "id": "insight-school-of-michigan-9-12",
+    "schoolName": "Insight School of Michigan (9-12)",
+    "senator": {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "email": "SenSAnthony@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Angela Witwer",
+      "party": "D",
+      "email": "AngelaWitwer@house.mi.gov"
+    }
+  },
+  {
+    "id": "international-academy-of-flint-k-12",
+    "schoolName": "International Academy of Flint (K-12)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cynthia Neeley",
+      "party": "D",
+      "email": "CynthiaNeeley@house.mi.gov"
+    }
+  },
+  {
+    "id": "island-city-academy-k-8",
+    "schoolName": "Island City Academy (K-8)",
+    "senator": {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "email": "SenSAnthony@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Angela Witwer",
+      "party": "D",
+      "email": "AngelaWitwer@house.mi.gov"
+    }
+  },
+  {
+    "id": "ivywood-classical-academy-lower-campus-k-6",
+    "schoolName": "Ivywood Classical Academy - Lower Campus (K-6)",
+    "senator": {
+      "name": "Rosemary Bayer",
+      "party": "D",
+      "email": "SenRBayer@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Morgan",
+      "party": "D",
+      "email": "JasonMorgan@house.mi.gov"
+    }
+  },
+  {
+    "id": "ivywood-classical-academy-upper-campus-7-11",
+    "schoolName": "Ivywood Classical Academy - Upper Campus (7-11)",
+    "senator": {
+      "name": "Rosemary Bayer",
+      "party": "D",
+      "email": "SenRBayer@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Morgan",
+      "party": "D",
+      "email": "JasonMorgan@house.mi.gov"
+    }
+  },
+  {
+    "id": "jackson-preparatory-early-college-6-12",
+    "schoolName": "Jackson Preparatory & Early College (6-12)",
+    "senator": {
+      "name": "Sue Shink",
+      "party": "D",
+      "email": "SenSShink@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Carrie Rheingans",
+      "party": "D",
+      "email": "CarrieRheingans@house.mi.gov"
+    }
+  },
+  {
+    "id": "jalen-rose-leadership-academy-9-12",
+    "schoolName": "Jalen Rose Leadership Academy (9-12)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "joseph-k-lumsden-bahweting-anishnabe-academy-k-8",
+    "schoolName": "Joseph K. Lumsden Bahweting Anishnabe Academy (K-8)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Parker Fairbairn",
+      "party": "R",
+      "email": "ParkerFairbairn@house.mi.gov"
+    }
+  },
+  {
+    "id": "joy-preparatory-academy-k-8",
+    "schoolName": "Joy Preparatory Academy (K-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Helena Scott",
+      "party": "D",
+      "email": "HelenaScott@house.mi.gov"
+    }
+  },
+  {
+    "id": "kalamazoo-prep-academy-9-12",
+    "schoolName": "Kalamazoo Prep Academy (9-12)",
+    "senator": {
+      "name": "Sean McCann",
+      "party": "D",
+      "email": "SenSMcCann@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Julie Rogers",
+      "party": "D",
+      "email": "JulieRogers@house.mi.gov"
+    }
+  },
+  {
+    "id": "kensington-woods-schools-6-12",
+    "schoolName": "Kensington Woods Schools (6-12)",
+    "senator": {
+      "name": "Lana Theis",
+      "party": "R",
+      "email": "SenLTheis@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jennifer Conlin",
+      "party": "D",
+      "email": "JenniferConlin@house.mi.gov"
+    }
+  },
+  {
+    "id": "keys-grace-academy-k-8",
+    "schoolName": "KEYS Grace Academy (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike McFall",
+      "party": "D",
+      "email": "MikeMcFall@house.mi.gov"
+    }
+  },
+  {
+    "id": "keystone-academy-k-8",
+    "schoolName": "Keystone Academy (K-8)",
+    "senator": {
+      "name": "Darrin Camilleri",
+      "party": "D",
+      "email": "SenDCamilleri@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Reggie Miller",
+      "party": "D",
+      "email": "ReggieMiller@house.mi.gov"
+    }
+  },
+  {
+    "id": "kingsbury-country-day-school-k-8",
+    "schoolName": "Kingsbury Country Day School (K-8)",
+    "senator": {
+      "name": "Ruth Johnson",
+      "party": "R",
+      "email": "SenRJohnson@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Josh Schriver",
+      "party": "R",
+      "email": "JoshSchriver@house.mi.gov"
+    }
+  },
+  {
+    "id": "kipp-detroit-imani-academy-kdg",
+    "schoolName": "Kipp Detroit Imani Academy (Kdg)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Karen Whitsett",
+      "party": "D",
+      "email": "KarenWhitsett@house.mi.gov"
+    }
+  },
+  {
+    "id": "knapp-charter-academy-k-2",
+    "schoolName": "Knapp Charter Academy (K-2)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephen Wooden",
+      "party": "D",
+      "email": "StephenWooden@house.mi.gov"
+    }
+  },
+  {
+    "id": "lake-superior-academy-k-5",
+    "schoolName": "Lake Superior Academy (K-5)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Prestin",
+      "party": "R",
+      "email": "DavePrestin@house.mi.gov"
+    }
+  },
+  {
+    "id": "landmark-academy-k-12",
+    "schoolName": "Landmark Academy (K-12)",
+    "senator": {
+      "name": "Daniel Lauwers",
+      "party": "R",
+      "email": "SenDLauwers@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Pavlov",
+      "party": "R",
+      "email": "JosephPavlov@house.mi.gov"
+    }
+  },
+  {
+    "id": "laurus-academy-k-8",
+    "schoolName": "Laurus Academy (K-8)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "learn4life-pontiac-9-12",
+    "schoolName": "Learn4Life Pontiac (9-12)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "leelanau-montessori-public-school-academy-k-6",
+    "schoolName": "Leelanau Montessori Public School Academy (K-6)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Betsy Coffia",
+      "party": "D",
+      "email": "BetsyCoffia@house.mi.gov"
+    }
+  },
+  {
+    "id": "legacy-charter-academy",
+    "schoolName": "Legacy Charter Academy",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "email": "DonavanMcKinney@house.mi.gov"
+    }
+  },
+  {
+    "id": "life-skills-center-of-pontiac",
+    "schoolName": "Life Skills Center of Pontiac",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "lifetech-academy-k-12",
+    "schoolName": "LifeTech Academy (K-12)",
+    "senator": {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "email": "SenSAnthony@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Angela Witwer",
+      "party": "D",
+      "email": "AngelaWitwer@house.mi.gov"
+    }
+  },
+  {
+    "id": "light-of-the-world-academy",
+    "schoolName": "Light of the World Academy",
+    "senator": {
+      "name": "Lana Theis",
+      "party": "R",
+      "email": "SenLTheis@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jennifer Conlin",
+      "party": "D",
+      "email": "JenniferConlin@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-barry-county-community-building-6-12",
+    "schoolName": "Lighthouse Academy - Barry County Community Building (6-12)",
+    "senator": {
+      "name": "Thomas Albert",
+      "party": "R",
+      "email": "SenTAlbert@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Angela Rigas",
+      "party": "R",
+      "email": "AngelaRigas@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-eagle-village-k-12",
+    "schoolName": "Lighthouse Academy - Eagle Village (K-12)",
+    "senator": {
+      "name": "Roger Hauck",
+      "party": "R",
+      "email": "SenRHauck@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tom Kunse",
+      "party": "R",
+      "email": "TomKunse@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-juvenile-justice-institute-6-12",
+    "schoolName": "Lighthouse Academy - Juvenile Justice Institute (6-12)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Nancy DeBoer",
+      "party": "R",
+      "email": "NancyDeBoer@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-muskegon-community-building",
+    "schoolName": "Lighthouse Academy - Muskegon Community Building",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-ottawa-juvenile-detention-center-3-12",
+    "schoolName": "Lighthouse Academy - Ottawa Juvenile Detention Center (3-12)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Greg VanWoerkom",
+      "party": "R",
+      "email": "GregVanWoerkom@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-south-campus-k-12",
+    "schoolName": "Lighthouse Academy - South Campus (K-12)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Phil Skaggs",
+      "party": "D",
+      "email": "PhilSkaggs@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-the-pier-9-12",
+    "schoolName": "Lighthouse Academy - The Pier (9-12)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephen Wooden",
+      "party": "D",
+      "email": "StephenWooden@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-the-port-5-12",
+    "schoolName": "Lighthouse Academy - The Port (5-12)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-academy-waalkes-2-12",
+    "schoolName": "Lighthouse Academy - Waalkes (2-12)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephen Wooden",
+      "party": "D",
+      "email": "StephenWooden@house.mi.gov"
+    }
+  },
+  {
+    "id": "lighthouse-connnections-academy-k-12",
+    "schoolName": "Lighthouse Connnections Academy (K-12)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "lincoln-king-adams-young-grove-campus-9-12",
+    "schoolName": "Lincoln-King Adams-Young - Grove Campus (9-12)",
+    "senator": {
+      "name": "Mallory McMorrow",
+      "party": "D",
+      "email": "SenMMcMorrow@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Helena Scott",
+      "party": "D",
+      "email": "HelenaScott@house.mi.gov"
+    }
+  },
+  {
+    "id": "lincoln-king-adams-young-6-8",
+    "schoolName": "Lincoln-King Adams-Young (6-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "linden-charter-academy-k-8",
+    "schoolName": "Linden Charter Academy (K-8)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jasper Martus",
+      "party": "D",
+      "email": "JasperMartus@house.mi.gov"
+    }
+  },
+  {
+    "id": "livingston-classical-academy-k-12",
+    "schoolName": "Livingston Classical Academy (K-12)",
+    "senator": {
+      "name": "Sue Shink",
+      "party": "D",
+      "email": "SenSShink@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jennifer Conlin",
+      "party": "D",
+      "email": "JenniferConlin@house.mi.gov"
+    }
+  },
+  {
+    "id": "macdowell-preparatory-academy-k-8",
+    "schoolName": "MacDowell Preparatory Academy (K-8)",
+    "senator": {
+      "name": "Mallory McMorrow",
+      "party": "D",
+      "email": "SenMMcMorrow@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "macomb-academy-12",
+    "schoolName": "Macomb Academy (12)",
+    "senator": {
+      "name": "Veronica Klinefelt",
+      "party": "D",
+      "email": "SenVKlinefelt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Denise Mentzer",
+      "party": "D",
+      "email": "DeniseMentzer@house.mi.gov"
+    }
+  },
+  {
+    "id": "macomb-montessori-academy-k-6",
+    "schoolName": "Macomb Montessori Academy (K-6)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "email": "DonavanMcKinney@house.mi.gov"
+    }
+  },
+  {
+    "id": "madison-academy-elementary-ms-k-8",
+    "schoolName": "Madison Academy Elementary/MS (K-8)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brian BeGole",
+      "party": "R",
+      "email": "BrianBeGole@house.mi.gov"
+    }
+  },
+  {
+    "id": "madison-academy-hs-9-12",
+    "schoolName": "Madison Academy HS (9-12)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Martin",
+      "party": "R",
+      "email": "DavidMartin@house.mi.gov"
+    }
+  },
+  {
+    "id": "madison-carver-academy-k-8",
+    "schoolName": "Madison-Carver Academy (K-8)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "marshall-academy-k-12",
+    "schoolName": "Marshall Academy (K-12)",
+    "senator": {
+      "name": "Jonathan Lindsey",
+      "party": "R",
+      "email": "SenJLindsey@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Sarah Lightner",
+      "party": "R",
+      "email": "SarahLightner@house.mi.gov"
+    }
+  },
+  {
+    "id": "martin-luther-king-jr-education-center-academy-k-8",
+    "schoolName": "Martin Luther King, Jr. Education Center Academy (K-8)",
+    "senator": {
+      "name": "Mallory McMorrow",
+      "party": "D",
+      "email": "SenMMcMorrow@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Helena Scott",
+      "party": "D",
+      "email": "HelenaScott@house.mi.gov"
+    }
+  },
+  {
+    "id": "merritt-academy-k-12",
+    "schoolName": "Merritt Academy (K-12)",
+    "senator": {
+      "name": "Daniel Lauwers",
+      "party": "R",
+      "email": "SenDLauwers@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jaime Greene",
+      "party": "R",
+      "email": "JaimeGreene@house.mi.gov"
+    }
+  },
+  {
+    "id": "metro-charter-academy-k-8",
+    "schoolName": "Metro Charter Academy (K-8)",
+    "senator": {
+      "name": "Darrin Camilleri",
+      "party": "D",
+      "email": "SenDCamilleri@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "email": "DylanWegela@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-collegiate-elementary-k-5",
+    "schoolName": "Michigan Collegiate Elementary (K-5)",
+    "senator": {
+      "name": "Veronica Klinefelt",
+      "party": "D",
+      "email": "SenVKlinefelt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mai Xiong",
+      "party": "D",
+      "email": "MaiXiong@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-collegiate-middle-high-school-6-12",
+    "schoolName": "Michigan Collegiate Middle/High School (6-12)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ron Robinson",
+      "party": "R",
+      "email": "RonRobinson@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-connections-academy-k-12",
+    "schoolName": "Michigan Connections Academy (K-12)",
+    "senator": {
+      "name": "Sam Singh",
+      "party": "D",
+      "email": "SenSSingh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Julie Brixie",
+      "party": "D",
+      "email": "JulieBrixie@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-educational-choice-center-trix-academy-k-8",
+    "schoolName": "Michigan Educational Choice Center - Trix Academy (K-8)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "email": "DonavanMcKinney@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-great-lakes-virtual-academy-k-12",
+    "schoolName": "Michigan Great Lakes Virtual Academy (K-12)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Curt VanderWall",
+      "party": "R",
+      "email": "CurtisVanderWall@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-international-prep-school-davison-learning-lab",
+    "schoolName": "Michigan International Prep School - Davison Learning Lab",
+    "senator": {
+      "name": "Kevin Daley",
+      "party": "R",
+      "email": "SenKDaley@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Martin",
+      "party": "R",
+      "email": "DavidMartin@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-international-prep-school-detroit-learning-lab",
+    "schoolName": "Michigan International Prep School - Detroit Learning Lab",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-international-prep-school-saginaw-learning-lab",
+    "schoolName": "Michigan International Prep School - Saginaw Learning Lab",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Amos O'Neal",
+      "party": "D",
+      "email": "AmosONeal@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-mathematics-and-science-academy-dequindre-pk-12",
+    "schoolName": "Michigan Mathematics and Science Academy - Dequindre (PK-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike McFall",
+      "party": "D",
+      "email": "MikeMcFall@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-mathematics-and-science-academy-lorraine-pk-5",
+    "schoolName": "Michigan Mathematics and Science Academy - Lorraine (PK-5)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike McFall",
+      "party": "D",
+      "email": "MikeMcFall@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-online-school-k-12",
+    "schoolName": "Michigan Online School (K-12)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Pauline Wendzel",
+      "party": "R",
+      "email": "PaulineWendzel@house.mi.gov"
+    }
+  },
+  {
+    "id": "michigan-virtual-charter-academy-k-12",
+    "schoolName": "Michigan Virtual Charter Academy (K-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike McFall",
+      "party": "D",
+      "email": "MikeMcFall@house.mi.gov"
+    }
+  },
+  {
+    "id": "mid-michigan-leadership-academy-k-8",
+    "schoolName": "Mid-Michigan Leadership Academy (K-8)",
+    "senator": {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "email": "SenSAnthony@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Emily Dievendorf",
+      "party": "D",
+      "email": "EmilyDievendorf@house.mi.gov"
+    }
+  },
+  {
+    "id": "mildred-c-wells-preparatory-academy-k-8",
+    "schoolName": "Mildred C. Wells Preparatory Academy (K-8)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joey Andrews",
+      "party": "D",
+      "email": "JoeyAndrews@house.mi.gov"
+    }
+  },
+  {
+    "id": "mill-creek-academy-k-5",
+    "schoolName": "Mill Creek Academy (K-5)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "John Roth",
+      "party": "R",
+      "email": "JohnRoth@house.mi.gov"
+    }
+  },
+  {
+    "id": "momentum-academy-k-8",
+    "schoolName": "Momentum Academy (K-8)",
+    "senator": {
+      "name": "Jim Runestad",
+      "party": "R",
+      "email": "SenJRunestad@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "mt-clemens-montessori-academy",
+    "schoolName": "Mt. Clemens Montessori Academy",
+    "senator": {
+      "name": "Kevin Hertel",
+      "party": "D",
+      "email": "SenKHertel@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Denise Mentzer",
+      "party": "D",
+      "email": "DeniseMentzer@house.mi.gov"
+    }
+  },
+  {
+    "id": "multicultural-academy-k-11",
+    "schoolName": "Multicultural Academy (K-11)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Morgan Foreman",
+      "party": "D",
+      "email": "MorganForeman@house.mi.gov"
+    }
+  },
+  {
+    "id": "muskegon-heights-academy-6-12",
+    "schoolName": "Muskegon Heights Academy (6-12)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "muskegon-lakeshore-hs-career-center-9-12",
+    "schoolName": "Muskegon Lakeshore HS & Career Center (9-12)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "muskegon-maritime-academy-k-5",
+    "schoolName": "Muskegon Maritime Academy (K-5)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "muskegon-montessori-academy-for-environmental-change-k-8",
+    "schoolName": "Muskegon Montessori Academy for Environmental Change (K-8)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Greg VanWoerkom",
+      "party": "R",
+      "email": "GregVanWoerkom@house.mi.gov"
+    }
+  },
+  {
+    "id": "nah-tah-wahsh-public-school-academy",
+    "schoolName": "Nah Tah Wahsh Public School Academy",
+    "senator": {
+      "name": "Edward McBroom",
+      "party": "R",
+      "email": "SenEMcBroom@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Prestin",
+      "party": "R",
+      "email": "DavePrestin@house.mi.gov"
+    }
+  },
+  {
+    "id": "new-branches-charter-academy",
+    "schoolName": "New Branches Charter Academy",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "new-dawn-academy-of-warren-k-8",
+    "schoolName": "New Dawn Academy of Warren (K-8)",
+    "senator": {
+      "name": "Paul Wojno",
+      "party": "D",
+      "email": "SenPWojno@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ron Robinson",
+      "party": "R",
+      "email": "RonRobinson@house.mi.gov"
+    }
+  },
+  {
+    "id": "new-paradigm-college-prep-k-8",
+    "schoolName": "New Paradigm College Prep (K-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "new-paradigm-glazer-academy-k-8",
+    "schoolName": "New Paradigm Glazer Academy (K-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Helena Scott",
+      "party": "D",
+      "email": "HelenaScott@house.mi.gov"
+    }
+  },
+  {
+    "id": "new-paradigm-loving-academy",
+    "schoolName": "New Paradigm Loving Academy",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "nextech-high-school-9-12",
+    "schoolName": "NexTech High School (9-12)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Carol Glanville",
+      "party": "D",
+      "email": "CAGlanville@house.mi.gov"
+    }
+  },
+  {
+    "id": "noor-international-academy-k-6",
+    "schoolName": "Noor International Academy (K-6)",
+    "senator": {
+      "name": "Michael Webber",
+      "party": "R",
+      "email": "SenMWebber@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Thomas Kuhn",
+      "party": "R",
+      "email": "TomKuhn@house.mi.gov"
+    }
+  },
+  {
+    "id": "north-central-academy-campus-k-12",
+    "schoolName": "North Central Academy Campus (K-12)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "John Roth",
+      "party": "R",
+      "email": "JohnRoth@house.mi.gov"
+    }
+  },
+  {
+    "id": "north-saginaw-charter-academy-k-8",
+    "schoolName": "North Saginaw Charter Academy (K-8)",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Matthew Bierlein",
+      "party": "R",
+      "email": "MatthewBierlein@house.mi.gov"
+    }
+  },
+  {
+    "id": "north-star-montessori-academy-k-8",
+    "schoolName": "North Star Montessori Academy (K-8)",
+    "senator": {
+      "name": "Edward McBroom",
+      "party": "R",
+      "email": "SenEMcBroom@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Karl Bohnak",
+      "party": "R",
+      "email": "KarlBohnak@house.mi.gov"
+    }
+  },
+  {
+    "id": "northridge-academy-k-8",
+    "schoolName": "Northridge Academy (K-8)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jasper Martus",
+      "party": "D",
+      "email": "JasperMartus@house.mi.gov"
+    }
+  },
+  {
+    "id": "oak-park-service-learning-academy-opsla-k-8",
+    "schoolName": "Oak Park Service Learning Academy (OPSLA) (K-8)",
+    "senator": {
+      "name": "Mallory McMorrow",
+      "party": "D",
+      "email": "SenMMcMorrow@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "oakland-academy-k-8",
+    "schoolName": "Oakland Academy (K-8)",
+    "senator": {
+      "name": "Sean McCann",
+      "party": "D",
+      "email": "SenSMcCann@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Matt Longjohn",
+      "party": "D",
+      "email": "MattLongjohn@house.mi.gov"
+    }
+  },
+  {
+    "id": "oakland-flextech-high-9-12",
+    "schoolName": "Oakland FlexTech High (9-12)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kelly Breen",
+      "party": "D",
+      "email": "KellyBreen@house.mi.gov"
+    }
+  },
+  {
+    "id": "oakland-international-academy-2-8",
+    "schoolName": "Oakland International Academy - (2-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "oakland-international-academy-9-12",
+    "schoolName": "Oakland International Academy - (9-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "oakland-international-academy-prek-1",
+    "schoolName": "Oakland International Academy - (PreK-1)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "oakside-prep-academy-k-12",
+    "schoolName": "Oakside Prep Academy (K-12)",
+    "senator": {
+      "name": "Jim Runestad",
+      "party": "R",
+      "email": "SenJRunestad@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "ojibwe-charter-school-k-12",
+    "schoolName": "Ojibwe Charter School (K-12)",
+    "senator": {
+      "name": "Edward McBroom",
+      "party": "R",
+      "email": "SenEMcBroom@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Prestin",
+      "party": "R",
+      "email": "DavePrestin@house.mi.gov"
+    }
+  },
+  {
+    "id": "old-mission-peninsula-school-k-5",
+    "schoolName": "Old Mission Peninsula School (K-5)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Betsy Coffia",
+      "party": "D",
+      "email": "BetsyCoffia@house.mi.gov"
+    }
+  },
+  {
+    "id": "old-redford-academy-elementary-pk-4",
+    "schoolName": "Old Redford Academy - Elementary (PK-4)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "old-redford-academy-high-school-9-12",
+    "schoolName": "Old Redford Academy - High School (9-12)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "old-redford-academy-middle-school-5-8",
+    "schoolName": "Old Redford Academy - Middle School (5-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "outlook-academy-youth-home-campus-5-12",
+    "schoolName": "Outlook Academy - Youth Home Campus (5-12)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Rachelle Smit",
+      "party": "R",
+      "email": "RachelleSmit@house.mi.gov"
+    }
+  },
+  {
+    "id": "outlook-academy-6-12",
+    "schoolName": "Outlook Academy (6-12)",
+    "senator": {
+      "name": "Aric Nesbitt",
+      "party": "R",
+      "email": "SenANesbitt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Rachelle Smit",
+      "party": "R",
+      "email": "RachelleSmit@house.mi.gov"
+    }
+  },
+  {
+    "id": "pansophia-academy-k-12",
+    "schoolName": "Pansophia Academy (K-12)",
+    "senator": {
+      "name": "Jonathan Lindsey",
+      "party": "R",
+      "email": "SenJLindsey@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jennifer Wortz",
+      "party": "R",
+      "email": "JenniferWortz@house.mi.gov"
+    }
+  },
+  {
+    "id": "paragon-charter-academy-k-8",
+    "schoolName": "Paragon Charter Academy (K-8)",
+    "senator": {
+      "name": "Sue Shink",
+      "party": "D",
+      "email": "SenSShink@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kathy Schmaltz",
+      "party": "R",
+      "email": "KathySchmaltz@house.mi.gov"
+    }
+  },
+  {
+    "id": "paramount-charter-academy-k-8",
+    "schoolName": "Paramount Charter Academy (K-8)",
+    "senator": {
+      "name": "Sean McCann",
+      "party": "D",
+      "email": "SenSMcCann@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Julie Rogers",
+      "party": "D",
+      "email": "JulieRogers@house.mi.gov"
+    }
+  },
+  {
+    "id": "pathways-academy-7-12",
+    "schoolName": "Pathways Academy (7-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "pembroke-academy",
+    "schoolName": "Pembroke Academy",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "pillars-academy-k-5",
+    "schoolName": "Pillars Academy (K-5)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Hoskins",
+      "party": "D",
+      "email": "JasonHoskins@house.mi.gov"
+    }
+  },
+  {
+    "id": "pittsfield-acres-academy-k-5",
+    "schoolName": "Pittsfield Acres Academy (K-5)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jimmie Wilson",
+      "party": "D",
+      "email": "JimmieWilson@house.mi.gov"
+    }
+  },
+  {
+    "id": "plymouth-scholars-charter-academy-k-8",
+    "schoolName": "Plymouth Scholars Charter Academy (K-8)",
+    "senator": {
+      "name": "Rosemary Bayer",
+      "party": "D",
+      "email": "SenRBayer@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Morgan",
+      "party": "D",
+      "email": "JasonMorgan@house.mi.gov"
+    }
+  },
+  {
+    "id": "pontiac-academy-for-excellence-elementary",
+    "schoolName": "Pontiac Academy for Excellence - Elementary",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "pontiac-academy-for-excellence-high-school",
+    "schoolName": "Pontiac Academy for Excellence - High School",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "pontiac-academy-for-excellence-middle-school",
+    "schoolName": "Pontiac Academy for Excellence - Middle School",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "prepnet-virtual-academy-k-12",
+    "schoolName": "PrepNet Virtual Academy (K-12)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Phil Skaggs",
+      "party": "D",
+      "email": "PhilSkaggs@house.mi.gov"
+    }
+  },
+  {
+    "id": "presque-isle-academy-9-12",
+    "schoolName": "Presque Isle Academy (9-12)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cameron Cavitt",
+      "party": "R",
+      "email": "CamCavitt@house.mi.gov"
+    }
+  },
+  {
+    "id": "prevail-academy",
+    "schoolName": "Prevail Academy",
+    "senator": {
+      "name": "Kevin Hertel",
+      "party": "D",
+      "email": "SenKHertel@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Denise Mentzer",
+      "party": "D",
+      "email": "DeniseMentzer@house.mi.gov"
+    }
+  },
+  {
+    "id": "quest-charter-academy-k-8",
+    "schoolName": "Quest Charter Academy (k-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "James DeSana",
+      "party": "R",
+      "email": "JamesDeSana@house.mi.gov"
+    }
+  },
+  {
+    "id": "reach-charter-academy-k-8",
+    "schoolName": "Reach Charter Academy (K-8)",
+    "senator": {
+      "name": "Veronica Klinefelt",
+      "party": "D",
+      "email": "SenVKlinefelt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mai Xiong",
+      "party": "D",
+      "email": "MaiXiong@house.mi.gov"
+    }
+  },
+  {
+    "id": "red-oak-academy-k-8",
+    "schoolName": "Red Oak Academy (K-8)",
+    "senator": {
+      "name": "Kevin Hertel",
+      "party": "D",
+      "email": "SenKHertel@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alicia St. Germaine",
+      "party": "R",
+      "email": "AliciaStGermaine@house.mi.gov"
+    }
+  },
+  {
+    "id": "redford-service-learning-academy-campus-k-8",
+    "schoolName": "Redford Service Learning Academy Campus (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "regent-park-scholars-charter-academy-k-8",
+    "schoolName": "Regent Park Scholars Charter Academy (K-8)",
+    "senator": {
+      "name": "Veronica Klinefelt",
+      "party": "D",
+      "email": "SenVKlinefelt@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kimberly Edwards",
+      "party": "D",
+      "email": "KimberlyEdwards@house.mi.gov"
+    }
+  },
+  {
+    "id": "relevant-academy-of-eaton-county-9-12",
+    "schoolName": "Relevant Academy of Eaton County (9-12)",
+    "senator": {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "email": "SenSAnthony@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Emily Dievendorf",
+      "party": "D",
+      "email": "EmilyDievendorf@house.mi.gov"
+    }
+  },
+  {
+    "id": "renaissance-public-school-academy-k-8",
+    "schoolName": "Renaissance Public School Academy (K-8)",
+    "senator": {
+      "name": "Roger Hauck",
+      "party": "R",
+      "email": "SenRHauck@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jerry Neyer",
+      "party": "R",
+      "email": "JerryNeyer@house.mi.gov"
+    }
+  },
+  {
+    "id": "richfield-public-school-academy-3-8",
+    "schoolName": "Richfield Public School Academy (3-8)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cynthia Neeley",
+      "party": "D",
+      "email": "CynthiaNeeley@house.mi.gov"
+    }
+  },
+  {
+    "id": "richfield-public-school-academy-early-learning-center-pk-2",
+    "schoolName": "Richfield Public School Academy Early Learning Center PK-2",
+    "senator": {
+      "name": "Kevin Daley",
+      "party": "R",
+      "email": "SenKDaley@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Phil Green",
+      "party": "R",
+      "email": "RepPhilGreen@house.mi.gov"
+    }
+  },
+  {
+    "id": "ridge-park-charter-academy-k-8",
+    "schoolName": "Ridge Park Charter Academy (K-8)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Phil Skaggs",
+      "party": "D",
+      "email": "PhilSkaggs@house.mi.gov"
+    }
+  },
+  {
+    "id": "rising-stars-academy-high-school",
+    "schoolName": "Rising Stars Academy (High School)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Donavan McKinney",
+      "party": "D",
+      "email": "DonavanMcKinney@house.mi.gov"
+    }
+  },
+  {
+    "id": "river-city-scholars-charter-academy-k-8",
+    "schoolName": "River City Scholars Charter Academy (K-8)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "riverside-academy-east-k-5",
+    "schoolName": "Riverside Academy East (K-5)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alabas Farhat",
+      "party": "D",
+      "email": "AlabasFarhat@house.mi.gov"
+    }
+  },
+  {
+    "id": "riverside-academy-west-6-12",
+    "schoolName": "Riverside Academy West (6-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alabas Farhat",
+      "party": "D",
+      "email": "AlabasFarhat@house.mi.gov"
+    }
+  },
+  {
+    "id": "saginaw-covenant-academy-9-12",
+    "schoolName": "Saginaw Covenant Academy (9-12)",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Amos O'Neal",
+      "party": "D",
+      "email": "AmosONeal@house.mi.gov"
+    }
+  },
+  {
+    "id": "saginaw-preparatory-academy-k-8",
+    "schoolName": "Saginaw Preparatory Academy (K-8)",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Amos O'Neal",
+      "party": "D",
+      "email": "AmosONeal@house.mi.gov"
+    }
+  },
+  {
+    "id": "success-virtual-learning-centers-of-michigan",
+    "schoolName": "Success Virtual Learning Centers of Michigan",
+    "senator": {
+      "name": "Rick Outman",
+      "party": "R",
+      "email": "SenROutman@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Pat Outman",
+      "party": "R",
+      "email": "PatOutman@house.mi.gov"
+    }
+  },
+  {
+    "id": "uplift-michigan-academy-k-12",
+    "schoolName": "Uplift Michigan Academy (K-12)",
+    "senator": {
+      "name": "Edward McBroom",
+      "party": "R",
+      "email": "SenEMcBroom@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Prestin",
+      "party": "R",
+      "email": "DavePrestin@house.mi.gov"
+    }
+  },
+  {
+    "id": "ser-youth-build-learning-academy-east-9-12",
+    "schoolName": "SER Youth Build Learning Academy - East (9-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "ser-youth-build-learning-academy-southwest-9-12",
+    "schoolName": "SER Youth Build Learning Academy - Southwest (9-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "south-arbor-charter-academy-k-8",
+    "schoolName": "South Arbor Charter Academy (K-8)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Reggie Miller",
+      "party": "D",
+      "email": "ReggieMiller@house.mi.gov"
+    }
+  },
+  {
+    "id": "south-canton-scholars-charter-academy-k-8",
+    "schoolName": "South Canton Scholars Charter Academy (K-8)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Ranjeev Puri",
+      "party": "D",
+      "email": "RanjeevPuri@house.mi.gov"
+    }
+  },
+  {
+    "id": "south-pointe-scholars-charter-academy-k-8",
+    "schoolName": "South Pointe Scholars Charter Academy (K-8)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Morgan",
+      "party": "D",
+      "email": "JasonMorgan@house.mi.gov"
+    }
+  },
+  {
+    "id": "st-clair-county-intervention-academy-6-12",
+    "schoolName": "St. Clair County Intervention Academy (6-12)",
+    "senator": {
+      "name": "Daniel Lauwers",
+      "party": "R",
+      "email": "SenDLauwers@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Pavlov",
+      "party": "R",
+      "email": "JosephPavlov@house.mi.gov"
+    }
+  },
+  {
+    "id": "star-international-academy-canton-location-pk-8",
+    "schoolName": "Star International Academy-Canton location (PK-8)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Peter Herzberg",
+      "party": "D",
+      "email": "PeterHerzberg@house.mi.gov"
+    }
+  },
+  {
+    "id": "star-international-academy-cte-center",
+    "schoolName": "Star International Academy-CTE Center",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Erin Byrnes",
+      "party": "D",
+      "email": "ErinByrnes@house.mi.gov"
+    }
+  },
+  {
+    "id": "star-international-academy-george",
+    "schoolName": "Star International Academy-George",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Erin Byrnes",
+      "party": "D",
+      "email": "ErinByrnes@house.mi.gov"
+    }
+  },
+  {
+    "id": "star-international-academy-hass-st-location-k-12",
+    "schoolName": "Star International Academy-Hass St. location (K-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Erin Byrnes",
+      "party": "D",
+      "email": "ErinByrnes@house.mi.gov"
+    }
+  },
+  {
+    "id": "state-street-academy-k-11",
+    "schoolName": "State Street Academy (K-11)",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Timothy Beson",
+      "party": "R",
+      "email": "TimothyBeson@house.mi.gov"
+    }
+  },
+  {
+    "id": "summit-academy-north-high-school-9-12",
+    "schoolName": "Summit Academy North - High School (9-12)",
+    "senator": {
+      "name": "Darrin Camilleri",
+      "party": "D",
+      "email": "SenDCamilleri@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "James DeSana",
+      "party": "R",
+      "email": "JamesDeSana@house.mi.gov"
+    }
+  },
+  {
+    "id": "summit-academy-north-elementary-school-k-5",
+    "schoolName": "Summit Academy North Elementary School (K-5)",
+    "senator": {
+      "name": "Darrin Camilleri",
+      "party": "D",
+      "email": "SenDCamilleri@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "James DeSana",
+      "party": "R",
+      "email": "JamesDeSana@house.mi.gov"
+    }
+  },
+  {
+    "id": "summit-academy-north-middle-school-6-8",
+    "schoolName": "Summit Academy North Middle School (6-8)",
+    "senator": {
+      "name": "Darrin Camilleri",
+      "party": "D",
+      "email": "SenDCamilleri@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "James DeSana",
+      "party": "R",
+      "email": "JamesDeSana@house.mi.gov"
+    }
+  },
+  {
+    "id": "taylor-exemplar-academy-k-8",
+    "schoolName": "Taylor Exemplar Academy (K-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "James DeSana",
+      "party": "R",
+      "email": "JamesDeSana@house.mi.gov"
+    }
+  },
+  {
+    "id": "taylor-preparatory-high-school-9-12",
+    "schoolName": "Taylor Preparatory High School (9-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "James DeSana",
+      "party": "R",
+      "email": "JamesDeSana@house.mi.gov"
+    }
+  },
+  {
+    "id": "the-dearborn-academy",
+    "schoolName": "The Dearborn Academy",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Alabas Farhat",
+      "party": "D",
+      "email": "AlabasFarhat@house.mi.gov"
+    }
+  },
+  {
+    "id": "the-greenspire-high-school-9-12",
+    "schoolName": "The Greenspire High School (9-12)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Betsy Coffia",
+      "party": "D",
+      "email": "BetsyCoffia@house.mi.gov"
+    }
+  },
+  {
+    "id": "the-greenspire-school-6-8",
+    "schoolName": "The Greenspire School (6-8)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Betsy Coffia",
+      "party": "D",
+      "email": "BetsyCoffia@house.mi.gov"
+    }
+  },
+  {
+    "id": "the-james-and-grace-lee-boggs-school-k-8",
+    "schoolName": "The James and Grace Lee Boggs School (K-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "the-new-standard-academy-k-12",
+    "schoolName": "The New Standard Academy (K-12)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cynthia Neeley",
+      "party": "D",
+      "email": "CynthiaNeeley@house.mi.gov"
+    }
+  },
+  {
+    "id": "three-lakes-academy-k-6",
+    "schoolName": "Three Lakes Academy (K-6)",
+    "senator": {
+      "name": "Edward McBroom",
+      "party": "R",
+      "email": "SenEMcBroom@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "David Prestin",
+      "party": "R",
+      "email": "DavePrestin@house.mi.gov"
+    }
+  },
+  {
+    "id": "three-oaks-public-school-academy-k-6",
+    "schoolName": "Three Oaks Public School Academy (K-6)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "timberland-academy-k-8",
+    "schoolName": "Timberland Academy (K-8)",
+    "senator": {
+      "name": "Jon Bumstead",
+      "party": "R",
+      "email": "SenJBumstead@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Will Snyder",
+      "party": "D",
+      "email": "WillSnyder@house.mi.gov"
+    }
+  },
+  {
+    "id": "tipton-academy-4-8",
+    "schoolName": "Tipton Academy - 4-8",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "email": "DylanWegela@house.mi.gov"
+    }
+  },
+  {
+    "id": "tipton-academy-pk-3",
+    "schoolName": "Tipton Academy - PK-3",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Dylan Wegela",
+      "party": "D",
+      "email": "DylanWegela@house.mi.gov"
+    }
+  },
+  {
+    "id": "trillium-academy-k-12",
+    "schoolName": "Trillium Academy (K-12)",
+    "senator": {
+      "name": "Darrin Camilleri",
+      "party": "D",
+      "email": "SenDCamilleri@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jamie Thompson",
+      "party": "R",
+      "email": "JamieThompson@house.mi.gov"
+    }
+  },
+  {
+    "id": "triumph-academy-k-8",
+    "schoolName": "Triumph Academy (K-8)",
+    "senator": {
+      "name": "Joseph Bellino",
+      "party": "R",
+      "email": "SenJBellino@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "James DeSana",
+      "party": "R",
+      "email": "JamesDeSana@house.mi.gov"
+    }
+  },
+  {
+    "id": "unity-academy",
+    "schoolName": "Unity Academy",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike McFall",
+      "party": "D",
+      "email": "MikeMcFall@house.mi.gov"
+    }
+  },
+  {
+    "id": "universal-academy-k-12",
+    "schoolName": "Universal Academy (K-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "universal-learning-academy-k-12",
+    "schoolName": "Universal Learning Academy (K-12)",
+    "senator": {
+      "name": "Dayna Polehanki",
+      "party": "D",
+      "email": "SenDPolehanki@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Peter Herzberg",
+      "party": "D",
+      "email": "PeterHerzberg@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-prep-schools-early-middle-college",
+    "schoolName": "University Prep Schools Early Middle College",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-prep-science-math-elementary-school-k-5",
+    "schoolName": "University Prep Science & Math Elementary School (K-5)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-prep-science-math-high-school-9-12",
+    "schoolName": "University Prep Science & Math High School (9-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-prep-science-math-middle-school-6-8",
+    "schoolName": "University Prep Science & Math Middle School (6-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-preparatory-academy-high-school-9-12",
+    "schoolName": "University Preparatory Academy - High School (9-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-preparatory-academy-middle-school-6-8",
+    "schoolName": "University Preparatory Academy - Middle School (6-8)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-preparatory-academy-elementary-ellen-thompson-campus-k-5",
+    "schoolName": "University Preparatory Academy Elementary-Ellen Thompson Campus (K-5)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-preparatory-academy-elementary-mark-murray-campus-k-5",
+    "schoolName": "University Preparatory Academy Elementary-Mark Murray Campus (K-5)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-preparatory-art-design-elementary-k-5",
+    "schoolName": "University Preparatory Art & Design Elementary (K-5)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tonya Myers Phillips",
+      "party": "D",
+      "email": "TonyaMyersPhillips@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-preparatory-art-design-ms-hs-6-12",
+    "schoolName": "University Preparatory Art & Design MS/HS (6-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "university-yes-academy-k-12",
+    "schoolName": "University YES Academy (K-12)",
+    "senator": {
+      "name": "Mallory McMorrow",
+      "party": "D",
+      "email": "SenMMcMorrow@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Regina Weiss",
+      "party": "D",
+      "email": "ReginaWeiss@house.mi.gov"
+    }
+  },
+  {
+    "id": "vanderbilt-charter-academy-k-8",
+    "schoolName": "Vanderbilt Charter Academy (K-8)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Nancy DeBoer",
+      "party": "R",
+      "email": "NancyDeBoer@house.mi.gov"
+    }
+  },
+  {
+    "id": "vanguard-charter-academy-k-8",
+    "schoolName": "Vanguard Charter Academy (K-8)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "John Fitzgerald",
+      "party": "D",
+      "email": "JohnFitzgerald@house.mi.gov"
+    }
+  },
+  {
+    "id": "virtual-learning-academy-of-st-clair-6-12",
+    "schoolName": "Virtual Learning Academy of St. Clair (6-12)",
+    "senator": {
+      "name": "Daniel Lauwers",
+      "party": "R",
+      "email": "SenDLauwers@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Pavlov",
+      "party": "R",
+      "email": "JosephPavlov@house.mi.gov"
+    }
+  },
+  {
+    "id": "vista-charter-academy-k-8",
+    "schoolName": "Vista Charter Academy (K-8)",
+    "senator": {
+      "name": "Winnie Brinks",
+      "party": "D",
+      "email": "SenWBrinks@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Kristian Grant",
+      "party": "D",
+      "email": "KristianGrant@house.mi.gov"
+    }
+  },
+  {
+    "id": "vista-meadows-academy-9-12",
+    "schoolName": "Vista Meadows Academy (9-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Erin Byrnes",
+      "party": "D",
+      "email": "ErinByrnes@house.mi.gov"
+    }
+  },
+  {
+    "id": "voyageur-academy-k-8",
+    "schoolName": "Voyageur Academy (K-8)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "voyageur-college-prep-9-12",
+    "schoolName": "Voyageur College Prep (9-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "w-a-y-academy-chicago-site-6-12",
+    "schoolName": "W-A-Y Academy - Chicago Site (6-12)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Karen Whitsett",
+      "party": "D",
+      "email": "KarenWhitsett@house.mi.gov"
+    }
+  },
+  {
+    "id": "w-a-y-academy-flint-7-12",
+    "schoolName": "W-A-Y Academy - Flint (7-12)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Cynthia Neeley",
+      "party": "D",
+      "email": "CynthiaNeeley@house.mi.gov"
+    }
+  },
+  {
+    "id": "w-a-y-academy-vernor-site-6-12",
+    "schoolName": "W-A-Y Academy - Vernor Site (6-12)",
+    "senator": {
+      "name": "Erika Geiss",
+      "party": "D",
+      "email": "SenEGeiss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Tyrone Carter",
+      "party": "D",
+      "email": "TyroneCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "w-a-y-michigan-6-12",
+    "schoolName": "W-A-Y Michigan (6-12)",
+    "senator": {
+      "name": "Stephanie Chang",
+      "party": "D",
+      "email": "SenSChang@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Joe Tate",
+      "party": "D",
+      "email": "JoeTate@house.mi.gov"
+    }
+  },
+  {
+    "id": "walden-green-montessori-k-8",
+    "schoolName": "Walden Green Montessori (K-8)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Greg VanWoerkom",
+      "party": "R",
+      "email": "GregVanWoerkom@house.mi.gov"
+    }
+  },
+  {
+    "id": "walker-charter-academy-k-8",
+    "schoolName": "Walker Charter Academy (K-8)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Carol Glanville",
+      "party": "D",
+      "email": "CAGlanville@house.mi.gov"
+    }
+  },
+  {
+    "id": "walton-charter-academy-k-8",
+    "schoolName": "Walton Charter Academy (K-8)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Brenda Carter",
+      "party": "D",
+      "email": "BrendaCarter@house.mi.gov"
+    }
+  },
+  {
+    "id": "warrendale-charter-academy-k-8",
+    "schoolName": "Warrendale Charter Academy (K-8)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Karen Whitsett",
+      "party": "D",
+      "email": "KarenWhitsett@house.mi.gov"
+    }
+  },
+  {
+    "id": "washington-parks-academy-k-8",
+    "schoolName": "Washington-Parks Academy (K-8)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "washtenaw-technical-middle-college-9-12",
+    "schoolName": "Washtenaw Technical Middle College (9-12)",
+    "senator": {
+      "name": "Jeff Irwin",
+      "party": "D",
+      "email": "SenJIrwin@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jason Morgan",
+      "party": "D",
+      "email": "JasonMorgan@house.mi.gov"
+    }
+  },
+  {
+    "id": "waterford-montessori-academy-elizabeth-lake-campus-k-3-6-8",
+    "schoolName": "Waterford Montessori Academy - Elizabeth Lake Campus (K-3, 6-8)",
+    "senator": {
+      "name": "Jim Runestad",
+      "party": "R",
+      "email": "SenJRunestad@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike Harris",
+      "party": "R",
+      "email": "MikeHarris@house.mi.gov"
+    }
+  },
+  {
+    "id": "waterford-montessori-academy-midland-campus-k-5",
+    "schoolName": "Waterford Montessori Academy - Midland Campus (K-5)",
+    "senator": {
+      "name": "Jim Runestad",
+      "party": "R",
+      "email": "SenJRunestad@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike Harris",
+      "party": "R",
+      "email": "MikeHarris@house.mi.gov"
+    }
+  },
+  {
+    "id": "wellspring-preparatory-high-school-9-12",
+    "schoolName": "Wellspring Preparatory High School (9-12)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephen Wooden",
+      "party": "D",
+      "email": "StephenWooden@house.mi.gov"
+    }
+  },
+  {
+    "id": "west-michigan-academy-of-arts-academics-k-8",
+    "schoolName": "West Michigan Academy of Arts & Academics (K-8)",
+    "senator": {
+      "name": "Roger Victory",
+      "party": "R",
+      "email": "SenRVictory@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Greg VanWoerkom",
+      "party": "R",
+      "email": "GregVanWoerkom@house.mi.gov"
+    }
+  },
+  {
+    "id": "west-michigan-academy-of-environmental-science-k-12",
+    "schoolName": "West Michigan Academy of Environmental Science (K-12)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Carol Glanville",
+      "party": "D",
+      "email": "CAGlanville@house.mi.gov"
+    }
+  },
+  {
+    "id": "west-michigan-aviation-academy-9-12",
+    "schoolName": "West Michigan Aviation Academy (9-12)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Phil Skaggs",
+      "party": "D",
+      "email": "PhilSkaggs@house.mi.gov"
+    }
+  },
+  {
+    "id": "west-village-academy-k-8",
+    "schoolName": "West Village Academy (K-8)",
+    "senator": {
+      "name": "Sylvia Santana",
+      "party": "D",
+      "email": "SenSSantana@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Erin Byrnes",
+      "party": "D",
+      "email": "ErinByrnes@house.mi.gov"
+    }
+  },
+  {
+    "id": "westfield-charter-academy-k-6",
+    "schoolName": "Westfield Charter Academy - K-6",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "westfield-preparatory-high-school-7-12",
+    "schoolName": "Westfield Preparatory High School (7-12)",
+    "senator": {
+      "name": "Mary Cavanagh",
+      "party": "D",
+      "email": "SenMCavanagh@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephanie Young",
+      "party": "D",
+      "email": "StephanieYoung@house.mi.gov"
+    }
+  },
+  {
+    "id": "weston-preparatory-academy-k-8",
+    "schoolName": "Weston Preparatory Academy (K-8)",
+    "senator": {
+      "name": "Jeremy Moss",
+      "party": "D",
+      "email": "SenJMoss@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Laurie Pohutsky",
+      "party": "D",
+      "email": "LauriePohutsky@house.mi.gov"
+    }
+  },
+  {
+    "id": "will-carleton-public-school-academy-k-12",
+    "schoolName": "Will Carleton Public School Academy (K-12)",
+    "senator": {
+      "name": "Joseph Bellino",
+      "party": "R",
+      "email": "SenJBellino@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Jennifer Wortz",
+      "party": "R",
+      "email": "JenniferWortz@house.mi.gov"
+    }
+  },
+  {
+    "id": "william-c-abney-elementary-k-6",
+    "schoolName": "William C. Abney - Elementary (K-6)",
+    "senator": {
+      "name": "Mark Huizenga",
+      "party": "R",
+      "email": "SenMHuizenga@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Stephen Wooden",
+      "party": "D",
+      "email": "StephenWooden@house.mi.gov"
+    }
+  },
+  {
+    "id": "windemere-park-charter-academy-k-8",
+    "schoolName": "Windemere Park Charter Academy (K-8)",
+    "senator": {
+      "name": "Sarah Anthony",
+      "party": "D",
+      "email": "SenSAnthony@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Emily Dievendorf",
+      "party": "D",
+      "email": "EmilyDievendorf@house.mi.gov"
+    }
+  },
+  {
+    "id": "windover-high-school-9-12",
+    "schoolName": "Windover High School (9-12)",
+    "senator": {
+      "name": "Vacant",
+      "party": null,
+      "email": null
+    },
+    "representative": {
+      "name": "Bill Schuette",
+      "party": "R",
+      "email": "BillSchuette@house.mi.gov"
+    }
+  },
+  {
+    "id": "woodland-park-academy-k-8",
+    "schoolName": "Woodland Park Academy (K-8)",
+    "senator": {
+      "name": "John Cherry",
+      "party": "D",
+      "email": "SenJCherry@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Mike Mueller",
+      "party": "R",
+      "email": "MikeMueller@house.mi.gov"
+    }
+  },
+  {
+    "id": "woodland-school-k-8",
+    "schoolName": "Woodland School (K-8)",
+    "senator": {
+      "name": "John Damoose",
+      "party": "R",
+      "email": "SenJDamoose@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "John Roth",
+      "party": "R",
+      "email": "JohnRoth@house.mi.gov"
+    }
+  },
+  {
+    "id": "youth-advancement-academy-7-12",
+    "schoolName": "Youth Advancement Academy (7-12)",
+    "senator": {
+      "name": "Sean McCann",
+      "party": "D",
+      "email": "SenSMcCann@senate.michigan.gov"
+    },
+    "representative": {
+      "name": "Matt Longjohn",
+      "party": "D",
+      "email": "MattLongjohn@house.mi.gov"
+    }
+  }
+]
