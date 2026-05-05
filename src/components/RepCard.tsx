@@ -1,27 +1,13 @@
-'use client';
-
-import { useState } from 'react';
 import type { Representative } from '@/types';
 
 interface Props {
   rep: Representative;
   chamber: 'Senator' | 'Representative';
+  mailtoHref?: string;
 }
 
-export default function RepCard({ rep, chamber }: Props) {
-  const [copied, setCopied] = useState(false);
+export default function RepCard({ rep, chamber, mailtoHref }: Props) {
   const isVacant = !rep.name || rep.name === 'Vacant';
-
-  async function copyEmail() {
-    if (!rep.email) return;
-    try {
-      await navigator.clipboard.writeText(rep.email);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {
-      // If clipboard is unavailable the email address is visible to copy manually
-    }
-  }
 
   return (
     <div className="bg-white rounded-lg border border-gray-200 shadow-sm p-4">
@@ -55,13 +41,13 @@ export default function RepCard({ rep, chamber }: Props) {
           )}
         </div>
 
-        {!isVacant && rep.email && (
-          <button
-            onClick={copyEmail}
-            className="shrink-0 text-sm bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium px-3 py-1.5 rounded-md transition-colors"
+        {!isVacant && mailtoHref && (
+          <a
+            href={mailtoHref}
+            className="shrink-0 text-sm bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded-md transition-colors whitespace-nowrap"
           >
-            {copied ? 'Copied!' : 'Copy Email'}
-          </button>
+            Open Email
+          </a>
         )}
       </div>
     </div>

@@ -18,17 +18,24 @@ function buildGreeting(school: School): string {
   return 'Dear Legislators,';
 }
 
-export function buildEmailBody(school: School, name: string, location: string): string {
+function buildBody(
+  greeting: string,
+  schoolName: string,
+  name: string,
+  location: string,
+  story?: string
+): string {
   const displayName = name.trim() || '___________';
   const displayLocation = location.trim() || '[City, ZIP Code]';
+  const storySection = story?.trim() || '[Add your personal message here]';
 
-  return `${buildGreeting(school)}
+  return `${greeting}
 
-My name is ${displayName}, and I am a member of the ${school.schoolName} school community.
+My name is ${displayName}, and I am a member of the ${schoolName} school community.
 
-I am writing to ask for your support of Michigan's public school academies. Public school academies serve students across our state and deserve equitable funding and strong legislative support.
+${storySection}
 
-[Add your personal message here]
+I urge your support for Michigan's public school academies. These schools serve students across our state and deserve equitable funding and strong legislative support.
 
 Thank you for your time and your dedication to Michigan's students.
 
@@ -37,10 +44,39 @@ ${displayName}
 ${displayLocation}`;
 }
 
-export function buildMailtoLink(school: School, name: string, location: string): string {
+export function buildEmailBody(
+  school: School,
+  name: string,
+  location: string,
+  story?: string
+): string {
+  return buildBody(buildGreeting(school), school.schoolName, name, location, story);
+}
+
+export function buildMailtoLink(
+  school: School,
+  name: string,
+  location: string,
+  story?: string
+): string {
   const emails = [school.senator.email, school.representative.email].filter(Boolean);
   const to = emails.join(',');
   const subject = encodeURIComponent(EMAIL_SUBJECT);
-  const body = encodeURIComponent(buildEmailBody(school, name, location));
+  const body = encodeURIComponent(buildEmailBody(school, name, location, story));
   return `mailto:${to}?bcc=${BCC}&subject=${subject}&body=${body}`;
+}
+
+export function buildSingleMailtoLink(
+  repEmail: string,
+  repName: string,
+  chamber: 'Senator' | 'Representative',
+  school: School,
+  name: string,
+  location: string,
+  story?: string
+): string {
+  const greeting = `Dear ${chamber} ${repName},`;
+  const subject = encodeURIComponent(EMAIL_SUBJECT);
+  const body = encodeURIComponent(buildBody(greeting, school.schoolName, name, location, story));
+  return `mailto:${repEmail}?bcc=${BCC}&subject=${subject}&body=${body}`;
 }

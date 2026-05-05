@@ -8,11 +8,12 @@ interface Props {
   school: School;
   name: string;
   location: string;
+  story?: string;
 }
 
-export default function EmailPreview({ school, name, location }: Props) {
+export default function EmailPreview({ school, name, location, story }: Props) {
   const [copied, setCopied] = useState(false);
-  const body = buildEmailBody(school, name, location);
+  const body = buildEmailBody(school, name, location, story);
 
   async function copyBody() {
     try {
