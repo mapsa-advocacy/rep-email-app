@@ -35,7 +35,7 @@ My name is ${displayName}, and I am a member of the ${schoolName} school communi
 
 ${storySection}
 
-I urge your support for Michigan's public school academies. These schools serve students across our state and deserve equitable funding and strong legislative support.
+I urge you to support Michigan's charter public schools. My story is a reflection of the students served across the state, and our schools deserve equitable funding, and legislative support.
 
 Thank you for your time and your dedication to Michigan's students.
 
